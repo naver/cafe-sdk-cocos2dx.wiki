@@ -6,6 +6,7 @@ App Scheme : 게임에서 배너 이미지를 누르면 App Scheme으로 이동�
 
 --
 **Android**
+
 App Scheme으로 이동하는 배너 이미지가 있을 때 다음과 같이 onCafeSdkClickAppSchemeBanner를 설정하면 터치 이벤트가 일어났을 때 App Scheme을 처리하는 기능을 구현할 수 있다.
 
 virtual void onCafeSdkClickAppSchemeBanner(const std::string& appScheme)
