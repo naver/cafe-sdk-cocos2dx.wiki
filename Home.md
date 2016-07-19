@@ -5,7 +5,7 @@ This page is guide document of NAVER CAFE SDK for cocos2dx
 * [Update Notes](https://github.com/naver/cafe-sdk-cocos2dx/blob/master/CHANGELOG.md)
 
 ----
-### **iOS Guide**
+### **cocos2dx Guide**
 
 ### [한국어](https://github.com/naver/cafe-sdk-cocos2dx/wiki/%5B%ED%95%9C%5D-%EB%AA%A9%EC%B0%A8)
 
